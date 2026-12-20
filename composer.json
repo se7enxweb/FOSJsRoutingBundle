@@ -2,7 +2,12 @@
     "name": "se7enxweb/friendsofsymfony-jsrouting-bundle",
     "type": "symfony-bundle",
     "description": "A pretty nice way to expose your Symfony2 routing to client applications.",
-    "keywords": [ "js routing", "routing", "javascript", "ezplatform" ],
+    "keywords": [
+        "js routing",
+        "routing",
+        "javascript",
+        "ezplatform"
+    ],
     "homepage": "http://friendsofsymfony.github.com",
     "license": "MIT",
     "authors": [
@@ -16,22 +21,26 @@
         }
     ],
     "require": {
-        "php": ">=5.3.2",
-        "se7enxweb/framework-bundle": "~2.3|3.*",
-        "symfony/serializer": "~2.3|3.*",
-        "symfony/console": "~2.3|3.*",
+        "php": "^7.1 || ^8.0",
+        "se7enxweb/synergy": "~3.4.62",
         "willdurand/jsonp-callback-validator": "~1.0"
+    },
+    "replace": {
+        "friendsofsymfony/jsrouting-bundle": "self.version"
     },
     "require-dev": {
         "symfony/expression-language": "~2.4|3.*",
         "symfony/phpunit-bridge": "^3.3"
     },
     "autoload": {
-        "psr-4": { "FOS\\JsRoutingBundle\\": "" }
+        "psr-4": {
+            "FOS\\JsRoutingBundle\\": ""
+        }
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.6-dev"
+            "dev-master": "1.6-dev",
+            "dev-1.x": "1.6-dev"
         }
     }
 }
